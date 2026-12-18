@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:04:40.547630+00:00",
+  "updated_at": "2026-12-18T14:58:33.437298+00:00",
   "source": "Binance BTCUSDT spot 15m candles",
   "early": [
     {
@@ -499,17 +499,6 @@
     }
   ],
   "post_lock": [
-    {
-      "round_start": 1793896200000,
-      "call_time": 1793897286687,
-      "phase": "post_lock",
-      "signal": "UP",
-      "score": 89,
-      "open_price": 76758.46,
-      "status": "MISS",
-      "final_price": 76352.17,
-      "resolved_at": 1793897286687
-    },
     {
       "round_start": 1793899800000,
       "call_time": 1793900727628,
@@ -3795,17 +3784,28 @@
       "signal": "DOWN",
       "score": 80,
       "open_price": 44768.93,
+      "status": "HIT",
+      "final_price": 44733.25,
+      "resolved_at": 1797605913437
+    },
+    {
+      "round_start": 1797605100000,
+      "call_time": 1797605913437,
+      "phase": "post_lock",
+      "signal": "UP",
+      "score": 89,
+      "open_price": 45017.13,
       "status": "PENDING"
     }
   ],
   "last_seen_closed": 0,
   "notes": "Scheduled cloud tracker. Signals are heuristic, not calibrated probabilities.",
   "current_round": {
-    "round_start": 1797580800000,
-    "open_price": 44768.93,
-    "elapsed_ms": 280547,
-    "current_price": 44768.93,
-    "latest_signal": "DOWN",
-    "score": 80
+    "round_start": 1797605100000,
+    "open_price": 45017.13,
+    "elapsed_ms": 813437,
+    "current_price": 45022.99,
+    "latest_signal": "UP",
+    "score": 89
   }
 }
